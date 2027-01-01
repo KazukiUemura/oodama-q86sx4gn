@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>大玉、街をゆく</title>
+<meta name="description" content="スマホを傾けるか、画面を指で引っぱって街の板を傾け、街の模型の上で運動会の大玉を転がすゲーム。木の枠に入った街の板で、崩れる道、ジャンプ台、はね橋、クレーンの鉄球、地下鉄、停電とビル風、怪獣との対決を越えてゴールまで運ぶ5コース。上から見下ろす、玉の目線、玉のうしろの3つの視点を遊びながら切り替えられる。木の迷路ゲーム、玉転がし、ラビリンス。">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="大玉、街をゆく">
+<meta property="og:description" content="街の上で大玉を転がして、ゴールまで運ぶゲーム。">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="大玉、街をゆく">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="icon" href="icon.png">
+<style>
+/* 題名の字体: RocknRoll One（SIL Open Font License 1.1）から、使う字だけ */
+@font-face{font-family:"RocknRoll One";font-display:swap;src:url(data:font/woff2;base64,d09GMgABAAAAAAzMABAAAAAAFrAAAAxyAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGYFSG4JUHHQGYACBLBEICpxAlyoLNAABNgIkAzgEIAWEJAcgFyQYZBvVEjNSk3ogU52JMW7oj19//v2M0qV7ILSMrBBfCMEIUIeIFKA2X3tSuswNtr1+Un+BmjMxfa/uQCpOxQT2HWbS+swlJKfZ6e+0w+nLAJ37v5FXje1ufGtS0K08Z+t9AICA5vTSzwhcQcWVxsxqdo7IzbETQO7VFEGu36/V987rD/EMqNoPQqaFY+98cZfKECJNTJpoaSadTKPiiRAiIRJqwUzaYouoVEPOMkyxl54NCIBo6LgLDnXVmk27MC+mKDsVYxOy41IwNjEqPQnzUqLSozAvNSo3HWOhojMeA8dYjEQhIs4ofVr7wQvxsEBQCMKug2AOjpDixHYhYBAABALZmIAtAJGPMWtSTHx0Ukx8blJsXEZ2Rlq6NrmJiTgEyoge9J4e4HVvSLn2IqAcSROjUnMxOXNgfGx+YlQq7PxMDNHaMhtQbDIawOFCIaJhHg2nYB2OYQZGwquuN6fOctieUaFpdaiOfXUYWsZPDuXmsOAOL/hc8V4juxlsGYuN7un836rbBvImn4ps2PCw91XkMC2QgCXyYzlW7w2K8VCgyz/yjzwtQ+RpmSw/y+75aEPypXTJq3JIujxA6NQKTLjBIy8FuLnclspplbFYxqHnzo/LzoVffnbuDHhIFk9hQ6VNTmGCIqhM9pRayeirwr81PGfvSCcUgDbTfcpm49oIOYIZZG84pQYm3kzXoPdqbXnN3o07sQx2416WKRsB3kjsYz5Q8AOgi5hdU+QEcgSR5gv4ST68HzgGAYyEDa62bwsiVolt4pA4JpJEvigX9aJF9Owfl9NUsKxxr5Q1pd78VnFQHBWJIk+me9fy7xfiPHFuORecc85xZ8DpdJqcOqfi9L/WlsZfBQ9ZSzVJTkCkhKnYwXQGmSfgfa5qTRv50laJWWUk6ZiyV9pIr8EU9hCDcqwKnDHGjJFGSIhlzZljWZaX9yLTJGuSNcpLG4Ufd22u11z/eavHGxGW6ednhS7inBu7NW/1wx638sqy8ooKp8qy+pKzlC7EL8yMxtsk/vBlpFN5glIKtclgaT8BqjlleJgz9vlfY9YSSulKbJpSPaXyzY9QexTGGJYIEY8fB+qJBVeNFKm3kX534D3OuCNimm6CdErpzINURjJuvQxASdtPgIIlEQMkylA7whmG/7HRYMwfMGeMPzA5g2EPBT85S05ZuBEjFSEZu60kv1U9/xzpLy9C7dIrznhxIUevCCFbJg2NdeIMbFiT3gLVKieAU/fjzDvJT6+MkHWKWXNxzjuWVlkjS6J8/f3820C9MefIkwwXoq+jLhfZwmdZAvHoIQgn6MWzF6H26NM6JCvSY/IeqGcePDBnAJUsxzm9rkA9/7yHsbAMIo5rVFv+EpD9Brpf0o37yXOkH/V7SunSCagxzjBjtFEIeVmReVkZORgkDY8HKoAfVgEGCKiCKZW+pEg/DFTfYXPNHs44V/KOLXtJQ/Edc8PoZPAhBp8T2/HzBIi5WPrE8EE6VQKqOgafcYYJ1ABCCNITiYj3HOGMdwzv06D2EemHfQgRxxrvUqQfB+obzmBRpy5BjSKdEJtciWRFKj727BlnmCZQie02IUinNLt7aC7p1mnqTagxfBHpJPnw/funocwYRjI+x5ZJx+/PVwB/mix+Z7mqJbeYNYOIw+YUceRgECFAnbMnHp16CR2BYyBdvE2IKDP23CQh4iMWx+VcGbcjPmJYuk+IrSA3OVSbYygAQyRjGO1LxoCXh4772PWq75H+EWqfOONDF8T2iFYAypaDFrKNYliSFbEJjO4FvKjMK8qeQd0fKfXRR+YlipeVPMnAaSjgBc8OeSDmEiKmFjVIgfxKChc88tAPAagBeN+ladLx2z4Y8AEK4AUFuKm7fTigZOfyQAFzu97PzjKUjr+n/3Bsvdqyfm9Bg3XEOjKI/wtrCurX7WoEwE26GSVGJFyPDhvoKa4GAWfiarMa8ze6z10Y5x7xp1sH0h23hge42u9ybXSeSLE5VEkpz93sm5afLF1aNWOVR8LioZVbXyQGW7Oa7yyuBGZyV/X365XR//sLws8fWQn3hrKjKurKre/+zIhaLlrQzu014d+292JgJndVf79eGf2/vyD8/JGVcG8oO6qirtz67s+MqOWiBe3cXhP+bXsvznIMXBUUuCowaGVg0MrfYoUOQagQhApB6AArVO8ku9C+8QC8Zp6YF2EZsA/fM1U8a7GLcKi3Cwe7PIAFlNhme1i+b53ic/u45a9rwj+fV4eA997Iu0m74WqfPo2365k1a0ZmQMKyfpSOwArVO8kutG88AK+ZJ+ZFWAbsw/dMFc9a7CIc6u3CwS4PYAElttkelu9bp/jcPm7565rwz+fVIeC9N/Ju0m642qdP4z9Ek73z3ysNADicDwM4P3A4jMpKnpTPk/J4Uh5fCmThbuCPwhmPsYOvWVBq2tbpU4++EXTHJvRJFAR5PoHgTzwQFPUJ9omrXpIUJYVAvOTZNP+pK1hKn6zG1UUEsnA38F17ZGB/IFSbRNhIX0XLg0pUDkrV/ygrk/lOVIxOE1q59o0jdH+x8oSTaz3vT/rQHpmoXSxDDNz0/AhBvODWqmkIJDxadipLfoTeTQOCb/4xB/2H/sUUqlFR+uP+RpdAjtyg3HrCp2kDkF8+CFaIA8/0P0l89xlFy5+WKJbU3OvalgSpeKIVbC3+Zhb2/grDv3pg2PMpDH/qNb3o8glmnG/JM4fGq8O0qGRe0pYzfrzDXzLjj0RdheWzFzSJcxJyyUl1jS41qelnvtprzVaXkutoZEa6UJhm4eCy08XZ9X76nLB1ur+IiGVMotFKv2cZk8+6LOoe6VTUpNDkA/nCJTqp6Qen5RkDgf0fYKAZ4+PT6ekJVmniRGrUZSQeY8F0RspLoicrn6JkxtXTLH+vsDHPfjTmiueiMCW6ZRrMNaEBp6a0uqVBqKV1uTYa4mOCHw9NG4788udlNkn5tbqCmMn3JyPuUErJQ2gncZuQEA2wopM8eqXgD6HwTo17wf6Uw8YLzfX6wsfEvRGvp8YNxf0v8F2nMDfIXnbMT4BV0+FxZRE6ZfFiUjMyI0+OL9fb3Nq44jS31Ctw2u4ETDByxw+mifvl1uPRRd9fofI8TXXRaxntQIlTldB1kz1nI9DxB/uL0KTjIjinNTScMzzzZkjqPTXtlmCNN+j9WI9yPSjXkGq8numKmocZ1Qk+S0mWgMH9PYmMBFVhETwQbvgzYX9nHUHSlmbBMpPGmRFiyb3UynKNaPg5jlezPip6U5+fDfGRkE3Lhh/yabWhBWcMcSc2c5uEgfmNcfWAOfreqFZ+Uq8NsHscCa/bC+g9TVoTkjIjy2gLefSlKXpNFejopde00THOUkp7Da6gj9aRx4q7cemFD5SPoOUSuVwil0vkcgltDGPKBkczqYU00WAI459bZjMEj5uKmbwON9aFb2kFnRP0wjY6xl5PaW/DVfqIsRTAKwCzW5l/48AcLuN5LZhjeFA5Got7HGaOygi/TrBGy75XVCoUlQpFpUJRCZhhR01Ze8m4xWduffyhGe+1aSGTy3nHfqmZYGEvm+k/BTL+GWLPLUlSyuvvOC2IBT5MFjs45STWlZyustcRN1aXGf8hqT8btDfSLwnD9DRFHGh/hPArD9oWQdMQ56arCY754l1Rxdk/b5Iq0iE9rSBY0kkvb8eRsM2ihyHwqfJqhzmZ43XYkjleR1gyB7D8TLs7NsOefGdc9GCvh5ZegIRnJsW8ffR89tnsl/Dm7iXkxaC7m/TY9Uj3NcZRfUYPUE/VP/TomoYoPALU9f8nDFlIfebXpJ4mBkmFkHQotdoDpZQlzjjDipUaalhjjQgi6KWSIUpJJowEwggzbNBmw6x0Y8GkCk2USZqXO13pgl79V+V7rbjvpQoWXqQGfHmSCpI4hmTddgZSFyw0SV2xEaXzbU0PPUwwwQjjxBFMcCtzO2P0MsLEkAliXDeA1Q4zRjfBFJNFAWUM004/Q+3IAQYobi+nk0DK6KSbSQZoZYyqNo75P9YwQ2iEEkQoIYS0bDVYphWwv2niyaKafMqJZy/yqESMydMZZoTZcmO3IJ4aYQrmsRoV9OSqGN/EJYwxTF8d2z2SpzLJBD1iDT6Ohk1e7256tZGTtBFUTz7MIMF0yeM9wbSXrr9tH3je3TjBvGhPlK27zvpu6lnMZH7FH+X131tIIfUuPVvNiLkC0JtfgXmFFCNCGk6EZFNIosbcOm4WN507CHuaQju4MTTadmhNA6OSlVoxAgAA) format("woff2")}
+:root{color-scheme:light;--red:#e5321f;--cream:#fff6e6;--ink:#33211c}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none;background:#f2b28c}
+body{color:var(--ink);font:16px/1.5 "Hiragino Sans","Hiragino Kaku Gothic ProN","Noto Sans JP",sans-serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:none}
+#app{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);overflow:hidden;width:100%;height:100%}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+[hidden]{display:none!important}
+h1,h2{font-family:"RocknRoll One","Hiragino Sans",sans-serif;font-weight:400;margin:0;line-height:1.1}
+button{font:inherit;font-weight:700;color:var(--ink);background:var(--cream);border:0;border-radius:16px;min-height:52px;padding:8px 16px;touch-action:manipulation;box-shadow:0 3px 0 #0003}
+button:active{transform:translateY(2px);box-shadow:0 1px 0 #0003}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.go{background:var(--red);color:#fff;font-size:20px;min-height:66px}
+.on{background:var(--ink);color:var(--cream)}
+#top{position:absolute;left:10px;right:10px;top:8px;height:56px;display:grid;grid-template-columns:minmax(0,1fr) 56px minmax(0,1fr);gap:8px;align-items:center;pointer-events:none}
+.tag{background:var(--cream);border-radius:12px;padding:4px 10px;font-weight:700;font-size:14px;line-height:1.35;justify-self:start}
+.tag b{display:block;font-size:17px;font-variant-numeric:tabular-nums}
+#clock{justify-self:end;text-align:right}
+#lv{width:56px;height:56px;border-radius:50%;background:radial-gradient(circle at 40% 32%,#e6f58a,#a9cf3a 70%,#86ab24);border:3px solid var(--cream);position:relative}
+#lv::after{content:"";position:absolute;inset:13px;border:2px solid #33211c88;border-radius:50%}
+#bub{position:absolute;left:50%;top:50%;width:17px;height:17px;margin:-8.5px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#ffffffb0 60%,#ffffff70);box-shadow:0 0 0 1px #5d7a1a88}
+#bot{position:absolute;left:10px;right:10px;bottom:10px;display:flex;gap:10px}
+#bot button{min-height:58px;padding:6px 12px}#re{flex:1;font-size:16px}#vw{flex:1;font-size:16px;background:var(--ink);color:var(--cream)}
+#vw b,#vw small{display:block;line-height:1.25}#vw small{font-size:13px;font-weight:400}
+#dim{position:absolute;inset:0;background:#0c0a12;opacity:0;pointer-events:none}
+#mm{inset:auto;left:10px;top:78px;width:99px;height:143px;border-radius:10px;border:3px solid var(--cream);background:#5b5e68;pointer-events:none}
+#warn{position:absolute;width:64px;margin:-32px;text-align:center;font-weight:700;font-size:14px;color:#fff;pointer-events:none}#warn i{display:block;width:0;height:0;margin:0 auto 2px;border:18px solid transparent;border-top:0;border-bottom:30px solid #ff2b2b;filter:drop-shadow(0 0 2px #fff)}#warn span{background:#ff2b2b;border-radius:8px;padding:1px 8px}
+#toast{position:absolute;left:50%;bottom:82px;transform:translateX(-50%);background:var(--ink);color:var(--cream);border-radius:12px;padding:7px 14px;font-weight:700;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none;width:max-content;max-width:96%;text-align:center}
+#toast.show{opacity:1}
+.sheet{position:absolute;left:0;right:0;bottom:0;padding:18px 18px 20px;background:var(--cream);border-radius:26px 26px 0 0;display:grid;gap:12px;max-width:520px;margin:auto;max-height:100%;overflow:auto}
+.sheet p{margin:0}
+.sheet button{box-shadow:0 3px 0 #33211c33}
+.sheet button:not(.go,.on){background:#f3dfc4}
+#title h1{font-size:clamp(34px,10.6vmin,46px);color:var(--red)}
+#title small{font-size:13px}
+.row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px}
+.row button{padding:6px 4px;font-size:15px;line-height:1.25}
+.pic{display:flex;gap:14px;align-items:center}.pic svg{flex:none;width:112px;height:84px}
+#saf ol{margin:0;padding-left:1.4em}#saf li{margin:3px 0}
+#dg{font-size:13px;line-height:1.4;overflow-wrap:anywhere}
+.res{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center;font-size:14px}.res b{display:block;font-size:28px;line-height:1.2;font-variant-numeric:tabular-nums}
+#pad{position:absolute;width:132px;height:132px;margin:-66px;border:3px solid #fffc;border-radius:50%;pointer-events:none}
+#pad i{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px;border-radius:50%;background:#fffc}
+video{position:absolute;width:1px;height:1px;opacity:.01;pointer-events:none}
+label{font-weight:700;font-size:15px}
+.now{display:flex;justify-content:space-between;gap:10px;margin:-4px 2px 0!important;font-size:15px}.now span{text-align:right}
+#fin2{background:none!important;box-shadow:none!important;font-size:14px;font-weight:400;min-height:44px;text-decoration:underline}.pic{perspective:300px}.pic .ita{transform-origin:56px 42px;animation:ita 2.6s ease-in-out infinite}.pic .tama{animation:tama 2.6s ease-in-out infinite}@keyframes ita{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(11deg)}}@keyframes tama{0%,100%{transform:translateX(-17px)}50%{transform:translateX(17px)}}@media(prefers-reduced-motion:reduce){.pic .ita,.pic .tama{animation:none}}
+/* 全画面の時の、切り欠きとホームバーのぶんの余白。--t と --b は main.js の layout で決める */
+#top{top:calc(8px + var(--t,0px))}#mm{top:calc(78px + var(--t,0px))}#bot{bottom:calc(10px + var(--b,0px))}#toast{bottom:calc(82px + var(--b,0px))}.sheet{padding-bottom:calc(20px + var(--b,0px))}
+#ins{position:fixed;visibility:hidden;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}#see{position:fixed;inset:0;pointer-events:none;visibility:hidden}
+</style></head><body>
+<i id="ins"></i><i id="see"></i>
+<div id="app">
+<canvas id="c" aria-label="街の板の上を転がる大玉"></canvas>
+<video id="keep" src="keep.mp4" playsinline muted loop></video>
+<div id="top" hidden><div class="tag"><span id="nm"></span><b id="fl"></b></div><div id="lv"><i id="bub"></i></div><div class="tag" id="clock"><span id="fc">落ちた 0</span><b id="tm">0.0</b></div></div>
+<div id="dim"></div><canvas id="mm" hidden aria-label="街の地図"></canvas><div id="warn" hidden><i></i><span>怪獣</span></div>
+<div id="toast" role="status"></div>
+<div id="bot" hidden><button id="re">水平を合わせる</button><button id="vw"><b>上から</b><small>視点をかえる</small></button><button id="mn">メニュー</button></div>
+<div id="pad" hidden><i></i></div>
+
+<section class="sheet" id="title">
+  <h1>大玉、街をゆく</h1>
+  <div class="pic"><svg viewBox="0 0 112 84" aria-hidden="true"><g class="ita"><path d="M17 58 34 30q1-2 4-2h36q3 0 4 2l17 28q2 5-4 5H21q-6 0-4-5z" fill="#33211c"/><path d="M25 57 39 33h34l14 24z" fill="#8b8f99"/><path d="M33 50 37 43h12l-2 7zM63 43h12l4 7H65z" fill="#f3dfc4"/><g class="tama"><circle cx="56" cy="46" r="9" fill="#fff"/><path d="M56 37a9 9 0 0 1 0 18q5-9 0-18zM50 39.300a9 9 0 0 0 0 13.400q3-7 0-13.400z" fill="#e5321f"/><circle cx="56" cy="46" r="9" fill="none" stroke="#33211c" stroke-width="1.500"/></g></g></svg><p id="lead"><b>スマホを板にして、水平に持つ。</b><br>傾けて、大玉をゴールへ運ぶ。</p></div>
+  <div class="row" id="pick" role="group" aria-label="街をえらぶ"></div>
+  <p class="now"><b id="cn"></b><span id="ct"></span></p>
+  <button class="go" id="go">傾けて遊ぶ</button>
+  <button id="fin" hidden>矢印キーで遊ぶ</button>
+</section>
+
+<section class="sheet" id="saf" hidden>
+  <h2 style="font:800 22px/1.3 inherit;font-family:inherit">Safariで開くと傾きで遊べる</h2>
+  <p id="why">この画面では、スマホの傾きを読み取れません。</p>
+  <ol><li>下のボタンでリンクをコピー</li><li>Safariを開いて、上の欄に貼る</li><li>「傾けて遊ぶ」を押して、「許可」を選ぶ</li></ol>
+  <button class="go" id="cp">リンクをコピー</button>
+  <button id="again">もう一回ためす</button><button id="fin2">傾きなしで、指で遊ぶ</button>
+  <p id="dg"></p>
+</section>
+
+<section class="sheet" id="level" hidden>
+  <div class="pic"><svg viewBox="0 0 112 84" aria-hidden="true"><g class="ita"><path d="M17 58 34 30q1-2 4-2h36q3 0 4 2l17 28q2 5-4 5H21q-6 0-4-5z" fill="#33211c"/><path d="M25 57 39 33h34l14 24z" fill="#8b8f99"/><path d="M33 50 37 43h12l-2 7zM63 43h12l4 7H65z" fill="#f3dfc4"/><g class="tama"><circle cx="56" cy="46" r="9" fill="#fff"/><path d="M56 37a9 9 0 0 1 0 18q5-9 0-18zM50 39.300a9 9 0 0 0 0 13.400q3-7 0-13.400z" fill="#e5321f"/><circle cx="56" cy="46" r="9" fill="none" stroke="#33211c" stroke-width="1.500"/></g></g></svg><p><b>お皿のように、画面を上へ。</b><br>水平になると、始まります。</p></div>
+  <button id="set">今の角度で始める</button>
+</section>
+
+<section class="sheet" id="goal" hidden>
+  <h2 id="gt" style="font-size:36px;color:var(--red)">着いた</h2>
+  <div class="res"><div><b id="g1"></b>タイム</div><div><b id="g2"></b>落ちた回数</div><div><b id="g3"></b>自己ベスト</div></div>
+  <button class="go" id="next">次の街へ</button><button id="retry">この街をもう一回</button>
+</section>
+
+<section class="sheet" id="menu" hidden>
+  <button class="go" id="cont">つづける</button>
+  <label>街をえらぶ</label><div class="row" id="pick2" role="group" aria-label="街をえらぶ"></div>
+  <label>玉の視点で、進む方へ向く速さ</label><div class="row" id="turn" role="group" aria-label="進む方へ向く速さ"></div>
+  <label>玉の動き</label><div class="row" id="sens" role="group" aria-label="玉の動き"></div>
+  <div class="row"><button id="snd"></button><button id="mode"></button></div>
+</section>
+</div>
+<script src="course.js"></script><script src="phys.js"></script><script src="tilt.js"></script><script src="sound.js"></script><script src="eye.js"></script><script src="main.js"></script>
+</body></html>
